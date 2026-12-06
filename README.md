@@ -1,3 +1,7 @@
+Project status: Archived
+
+This project is no longer actively maintained. The source code and documentation remain available for educational and reference purposes.
+
 # USB Power Meter
 
 Graphical BLE-based USB power meter in Python. Connects wirelessly to
